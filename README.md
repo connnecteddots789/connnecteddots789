@@ -36,4 +36,6 @@ I built Mealplay because I was spending the first few minutes of lunch scrolling
   <img height="165" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=connnecteddots789&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true">
 </p>
 
-![GitHub contribution activity over the last 31 days](https://github-readme-activity-graph.vercel.app/graph?username=connnecteddots789&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=73daca&area_color=7aa2f7&area=true&hide_border=true&custom_title=Contribution%20activity)
+### Contribution activity
+
+![GitHub contribution activity over the past year](https://ghchart.rshah.org/7aa2f7/connnecteddots789)
