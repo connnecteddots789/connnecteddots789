@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="108" viewBox="0 0 840 108">
+<title>Hi, I'm Chinmay Pujari</title>
+<style>
+@keyframes type{0%,5%{transform:translateX(0)}55%,90%{transform:translateX(594px)}100%{transform:translateX(0)}}
+.mask{animation:type 7s steps(22,end) infinite;transform:translateX(594px)}
+@keyframes blink{50%{opacity:0}}.cursor{animation:blink .9s step-end infinite}
+@media(prefers-reduced-motion:reduce){.mask,.cursor{animation:none}}
+</style>
+<rect width="840" height="108" rx="16" fill="#1a1b27"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="44" font-weight="bold">
+<text x="42" y="69" fill="#73daca">&gt;</text>
+<text x="95" y="69" textLength="594" lengthAdjust="spacingAndGlyphs" fill="#bb9af7">Hi, I'm <tspan fill="#7aa2f7">Chinmay Pujari</tspan></text>
+</g>
+<g class="mask"><rect x="95" y="23" width="717" height="63" fill="#1a1b27"/><rect x="96" y="31" width="4" height="46" fill="#73daca" class="cursor"/></g>
+</svg>
