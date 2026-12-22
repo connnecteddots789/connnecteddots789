@@ -1,4 +1,4 @@
-# Hi, I'm Chinmay Pujari
+# ![Hi, I'm Chinmay Pujari](./typing.svg)
 
 ![Profile views](https://komarev.com/ghpvc/?username=connnecteddots789&label=Profile%20views&color=565f89&style=flat-square)
 
@@ -38,4 +38,11 @@ I built Mealplay because I was spending the first few minutes of lunch scrolling
 
 ### Contribution activity
 
+![Animated contribution snake, December 2025 to December 2026](./snake.svg)
+
+<details>
+<summary>Live contribution calendar</summary>
+
 ![GitHub contribution activity over the past year](https://ghchart.rshah.org/7aa2f7/connnecteddots789)
+
+</details>
