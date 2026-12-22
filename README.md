@@ -28,3 +28,8 @@ I built Mealplay because I was spending the first few minutes of lunch scrolling
 [![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fconnnecteddots789&query=%24.public_repos&style=for-the-badge&logo=github&label=Public%20repos&labelColor=172033&color=0f766e)](https://github.com/connnecteddots789?tab=repositories)
 [![GitHub stars](https://img.shields.io/github/stars/connnecteddots789?style=for-the-badge&logo=github&label=Stars&labelColor=172033&color=2563eb)](https://github.com/connnecteddots789?tab=repositories&sort=stargazers)
 [![GitHub followers](https://img.shields.io/github/followers/connnecteddots789?style=for-the-badge&logo=github&label=Followers&labelColor=172033&color=7c3aed)](https://github.com/connnecteddots789?tab=followers)
+
+<p align="center">
+  <img height="165" alt="GitHub contribution streaks" src="https://streak-stats.demolab.com/?user=connnecteddots789&amp;theme=tokyonight&amp;hide_border=true">
+  <img height="165" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=connnecteddots789&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true">
+</p>
