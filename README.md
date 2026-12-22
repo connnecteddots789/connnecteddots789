@@ -1,5 +1,7 @@
 # Hi, I'm Chinmay Pujari
 
+![Profile views](https://komarev.com/ghpvc/?username=connnecteddots789&label=Profile%20views&color=565f89&style=flat-square)
+
 I'm a computer science and engineering student. I like building software around specific questions, from how to spot suspicious network traffic to what to watch over lunch.
 
 ## Tech stack
@@ -33,3 +35,5 @@ I built Mealplay because I was spending the first few minutes of lunch scrolling
   <img height="165" alt="GitHub contribution streaks" src="https://streak-stats.demolab.com/?user=connnecteddots789&amp;theme=tokyonight&amp;hide_border=true">
   <img height="165" alt="Most used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=connnecteddots789&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true">
 </p>
+
+![GitHub contribution activity over the last 31 days](https://github-readme-activity-graph.vercel.app/graph?username=connnecteddots789&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=73daca&area_color=7aa2f7&area=true&hide_border=true&custom_title=Contribution%20activity)
