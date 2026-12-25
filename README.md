@@ -4,6 +4,8 @@
 
 I'm a computer science and engineering student. I like building software around specific questions, from how to spot suspicious network traffic to what to watch over lunch.
 
+**Portfolio** · [chinmaypujari.pages.dev](https://chinmaypujari.pages.dev/)
+
 ## Tech stack
 
 ![Python, FastAPI, scikit-learn, TypeScript, React, Vite and Git](https://skillicons.dev/icons?i=python,fastapi,sklearn,ts,react,vite,git&theme=dark)
