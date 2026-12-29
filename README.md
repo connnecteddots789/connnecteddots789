@@ -2,9 +2,31 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=connnecteddots789&label=Profile%20views&color=565f89&style=flat-square)
 
-I'm a computer science and engineering student. I like building software around specific questions, from how to spot suspicious network traffic to what to watch over lunch.
+I'm Chinmay, a computer science and engineering student in Mangalore. I build tools to compare machine learning models and explore how people discover videos.
 
-**Portfolio** · [chinmaypujari.pages.dev](https://chinmaypujari.pages.dev/)
+[Portfolio](https://chinmaypujari.pages.dev/) · [Try Trendwave](https://trendwave-yt.pages.dev/) · [Browse my repositories](https://github.com/connnecteddots789?tab=repositories)
+
+## Selected projects
+
+### [SENTINEL](https://github.com/connnecteddots789/miniproject) · Python, FastAPI, React
+
+**How many features does a classifier need?** I compared three approaches on labelled network traffic. In one NSL-KDD experiment, Dynamic led on accuracy while Fixed finished the test split in less than half the time.
+
+[![SENTINEL comparison on NSL-KDD. Dynamic achieved 76.98% accuracy with 54 features. Fixed used 42 features and All used 122.](https://raw.githubusercontent.com/connnecteddots789/miniproject/main/docs/comparison.svg)](https://github.com/connnecteddots789/miniproject#try-the-comparison)
+
+[Compare your own CSV](https://github.com/connnecteddots789/miniproject#compare-your-own-models) · [Download the offline explorer](https://github.com/connnecteddots789/miniproject/raw/refs/heads/main/docs/explorer.html) · [Read the experiment log](https://github.com/connnecteddots789/miniproject/blob/main/FINAL_RESEARCH_RESULTS.md)
+
+### [Trendwave](https://github.com/connnecteddots789/Trendwave) · Video discovery
+
+What's taking off outside my YouTube recommendations? Trendwave lets me explore charts across 108 countries and regions. Try sorting India's chart by **Fastest rising** to see which videos are gaining views most quickly.
+
+[Explore India's chart](https://trendwave-yt.pages.dev/?country=IN) · [How the rankings work](https://github.com/connnecteddots789/Trendwave#readme)
+
+### [Mealplay](https://github.com/connnecteddots789/Mealplay) · Recommendation systems
+
+I built Mealplay because I was spending the first few minutes of lunch scrolling through YouTube. It puts one video on the first screen so I can start watching while my food is still hot.
+
+[View the illustrated case study](https://github.com/connnecteddots789/Mealplay#readme) · The preview uses sample data. The app and source code are private.
 
 ## Tech stack
 
@@ -13,19 +35,8 @@ I'm a computer science and engineering student. I like building software around 
 **Backend & data** · Python, FastAPI, pandas, NumPy, scikit-learn  
 **Frontend** · TypeScript, React, Vite, Recharts
 
-## Selected projects
-
-### [SENTINEL](https://github.com/connnecteddots789/miniproject) · Python
-
-Which features of a network connection help detect an intrusion? In this research prototype, I compare using all available features, a fixed subset, and a subset chosen dynamically. I run the comparisons separately on NSL-KDD and UNSW-NB15.
-
-[Explore the source and setup guide](https://github.com/connnecteddots789/miniproject#readme)
-
-### [Mealplay](https://github.com/connnecteddots789/Mealplay) · Recommendation systems
-
-I built Mealplay because I was spending the first few minutes of lunch scrolling through YouTube. It puts one video on the first screen so I can start watching while my food is still hot.
-
-[View the illustrated case study](https://github.com/connnecteddots789/Mealplay#readme) · The preview uses sample data. The app and source code are private.
+<details>
+<summary>GitHub activity and stats</summary>
 
 ## GitHub stats
 
@@ -42,9 +53,6 @@ I built Mealplay because I was spending the first few minutes of lunch scrolling
 
 ![Animated contribution snake, December 2025 to December 2026](./snake.svg)
 
-<details>
-<summary>Live contribution calendar</summary>
-
-![GitHub contribution activity over the past year](https://ghchart.rshah.org/7aa2f7/connnecteddots789)
+[View the live contribution calendar](https://github.com/connnecteddots789)
 
 </details>
